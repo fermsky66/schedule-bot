@@ -70,36 +70,7 @@ SCHEDULE = {
             "link": "https://jazz.sber.ru/snvuse?psw=OBQOCksSVB4ABAkcFAZDDQ8OFA",
         },
     ],
-    1: [  # Вторник
-        {
-            "time": "17:40", "end": "19:15", "week": 1,
-            "subject": "История государства и права зарубежных стран",
-            "type": "лекция",
-            "teacher": "Ливенцев Д.В.",
-            "link": "https://salutejazz.ru/calls/dy1b77?psw=OAMHE0UCFRoREwAFGhYCCR4ZHQ",
-        },
-        {
-            "time": "17:40", "end": "19:15", "week": 2,
-            "subject": "История государства и права зарубежных стран",
-            "type": "практика",
-            "teacher": "Ливенцев Д.В.",
-            "link": "https://salutejazz.ru/calls/dy1b77?psw=OAMHE0UCFRoREwAFGhYCCR4ZHQ",
-        },
-        {
-            "time": "19:25", "end": "20:55", "week": 1,
-            "subject": "Теория государства и права",
-            "type": "лекция",
-            "teacher": "Ливенцев Д.В.",
-            "link": "https://salutejazz.ru/calls/dy1b77?psw=OAMHE0UCFRoREwAFGhYCCR4ZHQ",
-        },
-        {
-            "time": "19:25", "end": "20:55", "week": 2,
-            "subject": "Теория государства и права",
-            "type": "практика",
-            "teacher": "Ливенцев Д.В.",
-            "link": "https://salutejazz.ru/calls/dy1b77?psw=OAMHE0UCFRoREwAFGhYCCR4ZHQ",
-        },
-    ],
+    1: [],  # Вторник — пусто
     2: [  # Среда (17:40 — пусто на обеих неделях)
         {
             "time": "19:25", "end": "20:55", "week": 1,
@@ -133,29 +104,8 @@ SCHEDULE = {
             "link": "https://telemost.yandex.ru/j/92797173159722502336974045018521880747",
             "link2": "https://jazz.sber.ru/qbbmyn?psw=OAdQAQAMFxFaF1cXXxgAAlUdSg",
         },
-        {
-            "time": "19:25", "end": "20:55", "week": 0,  # обе недели
-            "subject": "Иностранный язык",
-            "type": "практика",
-            "teacher": "Байдикова Т.В.",
-            "link": "https://telemost.yandex.ru/j/07471420914613330116705510203183450119",
-        },
     ],
     4: [  # Пятница
-        {
-            "time": "17:40", "end": "19:15", "week": 1,
-            "subject": "Правовое регулирование природопользования",
-            "type": "лекция",
-            "teacher": "Струков К.В.",
-            "link": "https://jazz.sber.ru/dqr3pk?psw=OApaXB8cDgILGl1KQAgZEQQQQA",
-        },
-        {
-            "time": "17:40", "end": "19:15", "week": 2,
-            "subject": "Правовое регулирование природопользования",
-            "type": "практика",
-            "teacher": "Струков К.В.",
-            "link": "https://jazz.sber.ru/dqr3pk?psw=OApaXB8cDgILGl1KQAgZEQQQQA",
-        },
         {
             "time": "19:25", "end": "20:55", "week": 1,
             "subject": "Региональный избирательный процесс",
@@ -513,20 +463,14 @@ async def cmd_users(update: Update, context: ContextTypes.DEFAULT_TYPE):
 async def cmd_exams(update: Update, context: ContextTypes.DEFAULT_TYPE):
     await update.message.reply_text(
         "<b>Зачёты:</b>\n"
-        "- Правовое регулирование природопользования\n"
         "- Региональный избирательный процесс\n"
-        "- Иностранный язык\n"
         "- Конституционное право\n"
         "- Юридическая психология\n\n"
         "<b>Зачёт с оценкой:</b>\n"
         "- Русский язык и культура речи в профессиональной сфере\n\n"
         "<b>Экзамены:</b>\n"
-        "- История государства и права зарубежных стран\n"
         "- История России\n"
-        "- Профессиональная этика юриста и правовые основы противодействия коррупции\n"
-        "- Теория государства и права\n\n"
-        "<b>Курсовая работа:</b>\n"
-        "- Теория государства и права\n\n"
+        "- Профессиональная этика юриста и правовые основы противодействия коррупции\n\n"
         "Сессия: <b>15.09.2026 – 30.09.2026</b>",
         parse_mode="HTML",
     )
