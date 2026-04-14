@@ -1,0 +1,11 @@
+app = 'schedule-bot-yu4'
+primary_region = 'ams'
+
+[build]
+
+[env]
+  TZ = "Europe/Moscow"
+
+[[vm]]
+  size = 'shared-cpu-1x'
+  memory = 256
